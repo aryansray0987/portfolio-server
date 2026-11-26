@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables — contains secrets (service_role key, password hash, JWT secret)
+.env
+.env.*
+!.env.example
+
+# Uploads / temp files
+uploads/
+tmp/
+
+# Logs & OS / editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
